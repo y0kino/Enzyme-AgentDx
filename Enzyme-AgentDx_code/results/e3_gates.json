@@ -1,0 +1,74 @@
+[
+  {
+    "name": "baseline (all reclassified)",
+    "keep": 608,
+    "correct": 578,
+    "wrong": 30,
+    "acc": 95.06578947368422,
+    "dropped": 0,
+    "wrong_dropped": 0
+  },
+  {
+    "name": "gate: gene has binding sites",
+    "keep": 106,
+    "correct": 104,
+    "wrong": 2,
+    "acc": 98.11320754716981,
+    "dropped": 502,
+    "wrong_dropped": 28
+  },
+  {
+    "name": "gate: gene has active+binding",
+    "keep": 4,
+    "correct": 3,
+    "wrong": 1,
+    "acc": 75.0,
+    "dropped": 604,
+    "wrong_dropped": 29
+  },
+  {
+    "name": "gate: dist>5 to both sites",
+    "keep": 608,
+    "correct": 578,
+    "wrong": 30,
+    "acc": 95.06578947368422,
+    "dropped": 0,
+    "wrong_dropped": 0
+  },
+  {
+    "name": "gate: density==0 both",
+    "keep": 608,
+    "correct": 578,
+    "wrong": 30,
+    "acc": 95.06578947368422,
+    "dropped": 0,
+    "wrong_dropped": 0
+  },
+  {
+    "name": "gate: enz_score<=0.30",
+    "keep": 608,
+    "correct": 578,
+    "wrong": 30,
+    "acc": 95.06578947368422,
+    "dropped": 0,
+    "wrong_dropped": 0
+  },
+  {
+    "name": "gate: annot + score<=0.30",
+    "keep": 106,
+    "correct": 104,
+    "wrong": 2,
+    "acc": 98.11320754716981,
+    "dropped": 502,
+    "wrong_dropped": 28
+  },
+  {
+    "name": "gate: annot + dist + score",
+    "keep": 106,
+    "correct": 104,
+    "wrong": 2,
+    "acc": 98.11320754716981,
+    "dropped": 502,
+    "wrong_dropped": 28
+  }
+]

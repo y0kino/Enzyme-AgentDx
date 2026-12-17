@@ -1,0 +1,26 @@
+{
+  "full (AgentDx, with Critic gate)": {
+    "reclass": 106,
+    "correct": 104,
+    "wrong": 2,
+    "acc": 98.1
+  },
+  "no_Critic (EnzymeDx original)": {
+    "reclass": 608,
+    "correct": 578,
+    "wrong": 30,
+    "acc": 95.1
+  },
+  "no_Retriever (AM logit only)": {
+    "reclass": 0,
+    "correct": 0,
+    "wrong": 0,
+    "acc": 0.0
+  },
+  "no_Router (same as full; router unused by core)": {
+    "reclass": 106,
+    "correct": 104,
+    "wrong": 2,
+    "acc": 98.1
+  }
+}

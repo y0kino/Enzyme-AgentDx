@@ -1,0 +1,54 @@
+{
+  "thr 0.05": {
+    "n": 2266,
+    "benign": 2266,
+    "path": 0,
+    "correct": 2237,
+    "wrong": 29,
+    "acc": 98.72
+  },
+  "thr 0.10": {
+    "n": 2959,
+    "benign": 2958,
+    "path": 1,
+    "correct": 2891,
+    "wrong": 68,
+    "acc": 97.7
+  },
+  "thr 0.15": {
+    "n": 3406,
+    "benign": 3386,
+    "path": 20,
+    "correct": 3280,
+    "wrong": 126,
+    "acc": 96.3
+  },
+  "holdout": {
+    "n": 1031,
+    "am_auc": 0.9460576575127658,
+    "agent_auc": 0.9830605926581159
+  },
+  "seed_stability": [
+    {
+      "seed": 0,
+      "n": 2279,
+      "correct": 2253,
+      "wrong": 26,
+      "acc": 98.86
+    },
+    {
+      "seed": 1,
+      "n": 2265,
+      "correct": 2239,
+      "wrong": 26,
+      "acc": 98.85
+    },
+    {
+      "seed": 2,
+      "n": 2319,
+      "correct": 2297,
+      "wrong": 22,
+      "acc": 99.05
+    }
+  ]
+}

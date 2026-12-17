@@ -1,0 +1,65 @@
+{
+  "stability": [
+    {
+      "seed": 42,
+      "reclass": 608,
+      "correct": 578,
+      "wrong": 30,
+      "acc": 95.07,
+      "gate_keep": 106,
+      "gate_correct": 104,
+      "gate_wrong": 2,
+      "gate_acc": 98.11
+    },
+    {
+      "seed": 0,
+      "reclass": 611,
+      "correct": 583,
+      "wrong": 28,
+      "acc": 95.42,
+      "gate_keep": 105,
+      "gate_correct": 103,
+      "gate_wrong": 2,
+      "gate_acc": 98.1
+    },
+    {
+      "seed": 1,
+      "reclass": 606,
+      "correct": 579,
+      "wrong": 27,
+      "acc": 95.54,
+      "gate_keep": 105,
+      "gate_correct": 103,
+      "gate_wrong": 2,
+      "gate_acc": 98.1
+    },
+    {
+      "seed": 2,
+      "reclass": 606,
+      "correct": 578,
+      "wrong": 28,
+      "acc": 95.38,
+      "gate_keep": 104,
+      "gate_correct": 102,
+      "gate_wrong": 2,
+      "gate_acc": 98.08
+    },
+    {
+      "seed": 3,
+      "reclass": 610,
+      "correct": 582,
+      "wrong": 28,
+      "acc": 95.41,
+      "gate_keep": 105,
+      "gate_correct": 103,
+      "gate_wrong": 2,
+      "gate_acc": 98.1
+    }
+  ],
+  "runtime_5seeds_sec": 0.8,
+  "per_variant_ms": 0.003,
+  "workflow": {
+    "n_total": 45579,
+    "baseline_resolved": 0
+  }
+}

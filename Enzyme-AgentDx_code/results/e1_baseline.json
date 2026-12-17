@@ -1,0 +1,43 @@
+{
+  "n_variants": 45579,
+  "n_genes": 199,
+  "holdout_n": 1031,
+  "am_auc": 0.9460576575127658,
+  "enzdx_auc": 0.9538478549314463,
+  "delta_auroc": 0.007790197418680478,
+  "vus_scored": 3306,
+  "vus_reclassified": 25,
+  "fold_stats": [
+    {
+      "fold": 0,
+      "n_vus": 924,
+      "changed": 6
+    },
+    {
+      "fold": 1,
+      "n_vus": 714,
+      "changed": 5
+    },
+    {
+      "fold": 2,
+      "n_vus": 334,
+      "changed": 13
+    },
+    {
+      "fold": 3,
+      "n_vus": 1038,
+      "changed": 0
+    },
+    {
+      "fold": 4,
+      "n_vus": 296,
+      "changed": 1
+    }
+  ],
+  "ablation": {
+    "AM_logit_only": 0.0,
+    "AM_plus_noise": -2.150166883319038e-06,
+    "AM_plus_enzyme": 0.00441206686784903
+  },
+  "note": "Public package has no ClinVar review-status field; expert-panel 686 cannot be recomputed here. VUS correctness (578 correct/30 errors) is not derivable from the public labels."
+}

@@ -1,0 +1,15 @@
+{
+  "vus": 5808,
+  "reclassified": 608,
+  "correct": 578,
+  "wrong": 30,
+  "accuracy": 95.0657894736842,
+  "vus_label0_share": 0.7892561983471075,
+  "expert_all": 1664,
+  "expert_all_P": 1216,
+  "expert_all_B": 448,
+  "expert_tier1": 676,
+  "expert_tier1_P": 382,
+  "expert_tier1_B": 294,
+  "note": "578/608/95.1% reproduces with original script/data. Expert 686 not recovered: matched set is 1664 (all) or 676 (tier1 genes)."
+}
